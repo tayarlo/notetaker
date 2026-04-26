@@ -1,0 +1,53 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-accent: #2383E2;
+  --color-accent-hover: #1E6FC6;
+  --color-ink-primary: #191919;
+  --color-ink-secondary: #6B6B6B;
+  --color-ink-tertiary: #9B9B9B;
+  --color-border: #E8E8E8;
+  --color-canvas: #FFFFFF;
+  --color-surface: #F7F6F3;
+  --color-hover-surface: #EFEFED;
+  --color-danger: #EB5757;
+  --color-code-bg: #F7F6F3;
+  --color-selection: rgba(35, 131, 226, 0.15);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Inter', system-ui, sans-serif;
+  color: var(--color-ink-primary);
+  background-color: var(--color-canvas);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+::selection {
+  background-color: var(--color-selection);
+}
+
+:root {
+  --accent: var(--color-accent);
+  --accent-hover: var(--color-accent-hover);
+  --ink-primary: var(--color-ink-primary);
+  --ink-secondary: var(--color-ink-secondary);
+  --ink-tertiary: var(--color-ink-tertiary);
+  --border: var(--color-border);
+  --canvas: var(--color-canvas);
+  --surface: var(--color-surface);
+  --hover-surface: var(--color-hover-surface);
+  --danger: var(--color-danger);
+}
